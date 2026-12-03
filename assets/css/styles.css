@@ -1,0 +1,33 @@
+:root {
+    --color-dark: #0d0d0d;
+    --color-light: #ffffff;
+    --color-accent: #7a5cff;
+    --spacing-small: 1rem;
+    --spacing-medium: 2rem;
+    --font-main: Arial, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    font-family: var(--font-main);
+}
+h1,
+h2,
+h3 {
+    margin-top: 0;
+}
+
+nav {
+    padding: var(--spacing-small);
+}
+
+nav a {
+    color: var(--color-light);
+    text-decoration: none;
+    margin-right: var(--spacing-small);
+}
